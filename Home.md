@@ -22,4 +22,39 @@ sanoma = luo_sanoma(([3000,4000,5000,0], '<','>','|',127))
 
 <3000|4000|5003|3|122>
 ```
+Funktio palauttaa merkkijonen, joka koostuu alkumerkistä, arvoista,varmistussummasta ja loppu merkistä
+
+Funktion syntaksi
+`def pura_sanoma(arvot, alkumerkki, loppumerkki, erotin, jakaja):`
+
+* arvot: lista sanomaan kuuluvista mittaustuloksista
+* Alkumerkki: erikoismerkki, jolla merkitään sanoman alku
+* loppumerkki: erikoismerkki, jolla merkitään sanoman loppu
+* erotin: erikoismerkki, joka tulee mittaustulosten väliin
+* jakaja: kokonaisluku, jo
+
+Funktion toiminta
+
+Palauttaa arvolistan, virhekoodin ja tarkistussumman
+
+Funktion toiminta
+
+![Vuokaavio funktion toiminnasta](https://github.com/JouniKiiskila/BrachTest/blob/development/docs/pictures/puraSanomaFC.png)
+
+Esimerkki funktion käytöstä
+
+```
+python
+purettu_sanoma = pura_sanoma(sanoma, '<','>','|',127)
+   print(purettu_sanoma)
+[['3000', '4000', '5000', '0'], 0, 'Data OK']
+
+```
+
+
+
+
+
+
+
 
