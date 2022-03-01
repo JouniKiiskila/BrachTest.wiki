@@ -15,10 +15,11 @@ Funktion syntaksi
 Funktion toiminta
 
 Esimerkkejä funktion käytöstä`def luo_sanoma(arvot, alkumerkki, loppumerkki, erotin, jakaja):`
-
-´´´python
+```
+python
 sanoma = luo_sanoma(([3000,4000,5000,0], '<','>','|',127))
    print(sanoma)
 
 <3000|4000|5003|3|122>
-´´´
+```
+
