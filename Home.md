@@ -37,6 +37,15 @@ Funktion toiminta
 
 Palauttaa arvolistan, virhekoodin ja tarkistussumman
 
+| Koodi| Virheilmoitus | Syy |
+|---|---|---|
+0 | Data OK | Sanoma purettu onnistuneesti
+1 | Alkumerkki puuttuu | Viestiä ei ole luettu alusta asti
+2 | Loppumerkki puuttuu | Viestiä ei ole luettu loppuun asti
+3 | Sanoma ei sisällä tarvittavaa dataa, viestissä ainoastaan varmiste | Data, varmistussumma tai erotin puuttuu
+4 | Sanoma vahingoittunut, varmistussumma ei täsmää | sanoman sisältö muuttunut siirros aikana
+
+
 Funktion toiminta
 
 ![Vuokaavio funktion toiminnasta](https://github.com/JouniKiiskila/BrachTest/blob/development/docs/pictures/puraSanomaFC.png)
