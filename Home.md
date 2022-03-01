@@ -4,7 +4,7 @@ Kirjaston funktioilla luodaa ja puretaan sanomia.
 
 ## Pura_sanoma-funktio
 
-Funktion syntaksi
+Funktion syntaksihttps://github.com/JouniKiiskila/BrachTest/wiki/_new
 `def luo_sanoma(arvot, alkumerkki, loppumerkki, erotin, jakaja):`
 
 * arvot: lista sanomaan kuuluvista mittaustuloksista
